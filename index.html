@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para mi Ratoncita Monsesita</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Lora:ital,wght@0,400;1,400&display=swap');
+
+        :root {
+            --bg-color: #FAF5F5;
+            --text-main: #2C2C2C;
+            --text-muted: #5A5A5A;
+            --accent: #D4A373;
+            --accent-light: #E9D2B6;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Lora', serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            overflow-x: hidden;
+        }
+
+        /* Animaciones para que el texto aparezca suavemente */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeIn 1.5s forwards;
+        }
+
+        @keyframes fadeIn {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        header {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 20px;
+            background: linear-gradient(to bottom, #FFFFFF, #FAF5F5);
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            margin-bottom: 10px;
+            color: var(--text-main);
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: var(--accent);
+            font-style: italic;
+            letter-spacing: 2px;
+        }
+
+        .section {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: var(--accent);
+            margin-bottom: 30px;
+        }
+
+        p {
+            font-size: 1.15rem;
+            line-height: 1.8;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+
+        .heart {
+            color: var(--accent);
+            font-size: 2rem;
+            margin: 40px 0;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+
+        .button-container {
+            margin-top: 50px;
+            padding-bottom: 80px;
+            text-align: center;
+        }
+
+        .btn {
+            background-color: var(--accent);
+            color: white;
+            padding: 15px 40px;
+            text-decoration: none;
+            font-family: 'Playfair Display', serif;
+            font-size: 1.2rem;
+            border-radius: 30px;
+            transition: background-color 0.3s ease;
+            box-shadow: 0 4px 15px rgba(212, 163, 115, 0.4);
+        }
+
+        .btn:hover {
+            background-color: #b0855a;
+        }
+
+        /* Estilos para móviles */
+        @media (max-width: 600px) {
+            h1 { font-size: 2.5rem; }
+            h2 { font-size: 2rem; }
+            p { font-size: 1.05rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="fade-in">
+        <div class="subtitle">MI AMOR, MI VIDA</div>
+        <h1>Para mi Ratoncita Monsesita</h1>
+        <p style="margin-top: 20px; font-style: italic;">Por favor lee esto mi ratoncita</p>
+    </header>
+
+    <div class="section fade-in" style="animation-delay: 0.5s;">
+        <h2>Lo que trajiste a mi vida</h2>
+        <p>
+            Desde el momento en que llegaste, todo cambió. Antes de ti, mi vida estaba bien, pero tú la hiciste increíble. Me enseñaste lo que es la felicidad de verdad, la paz de tener a alguien en quien confiar en reir y chismosear y cotorrear
+        </p>
+        <p>
+            Mejoraste mi vida de maneras que ni siquiera sé cómo explicar me cada risa, cada estupido cada ,tonto, cada putita todo eso que me decias todas esas palabras e incluso mas, me hacian reir mucho, te amo, siempre te he amado
+        </p>
+    </div>
+
+    <div class="section fade-in" style="animation-delay: 1s;">
+        <div class="heart">♥</div>
+        <h2>Nuestras promesas</h2>
+        <p>
+            Te acuerdas cuando hablábamos de casarnos? de tu anillo que quieres un anillote y todo eso yo sueño y deseo verte un dia caminar hacia mi con un vestido de bodas que te hayan brillar mas de lo que ya brillas, sabiendo que voy a pasar el resto de mis días haciéndote la mujer más feliz del universo
+        </p>
+        <p>
+            No quiero ese futuro con nadie más. Ese futuro tiene tu nombre, tiene tu risa  y tiene nuestro amor y todas nuestras llamadas . Sé que me he equivocado se que he sido intenso y muy posesivo contigo lo se, pero en el fondo solo quiero tenerte a mi lado, mi amor la mujer que mas amo
+        </p>
+    </div>
+
+    <div class="section fade-in" style="animation-delay: 1.5s;">
+        <h2>Perdóname mi ratoncita</h2>
+        <p>
+            Te escribo esto porque te amo muchísimo y porque mi corazón no está completo si no estás tú te amo
+        </p>
+        <p>
+            Amor porfavor, dame la mano y camina junto a mi en este camino que es la vida, te amo y porque te amo te atormento porque amar para mi significas tu, tu para mi eres el significado de amar, porque yo te amo tu eres mi vida, mi ratoncita, mi princesita kurylov3
+        </p>
+        <p style="font-weight: bold; margin-top: 40px; color: var(--text-main);">
+            Te amo con todo mi corazon
+            dale click mor, vuelve con tu esposo mi bella esposa, te amo
+        </p>
+    </div>
+
+    <div class="button-container fade-in" style="animation-delay: 2s;">
+        <a href="https://wa.me/34617948509" class="btn" id="whatsapp-btn">Mi ratoncita yo te amo mucho   
+            ,presiona aqui amor porfavor </a>
+    </div>
+
+    <script>
+        // Pequeño script para que las secciones vayan apareciendo mientras hace scroll
+        document.addEventListener("DOMContentLoaded", function() {
+            const sections = document.querySelectorAll('.fade-in');
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = 1;
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            sections.forEach(section => {
+                observer.observe(section);
+            });
+        });
+    </script>
+</body>
+</html>
